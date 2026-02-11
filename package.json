@@ -1,0 +1,20 @@
+{
+  "name": "shannon-ai-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:frontend\"",
+    "dev:api": "cd api && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build:api && npm run build:frontend",
+    "build:api": "cd api && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "install:all": "npm install && cd api && npm install && cd ../frontend && npm install",
+    "shannon:start": "cd shannon-core && ./shannon start",
+    "shannon:stop": "cd shannon-core && ./shannon stop",
+    "shannon:logs": "cd shannon-core && ./shannon logs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
